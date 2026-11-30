@@ -16,7 +16,7 @@ body {
 .center-container {
   background-color: hsl(0, 0%, 12%);
   height: fit-content;
-  width: 375px;
+  width: 300px;
   padding: 25px;
   margin: 16px;
   text-align: center;
@@ -57,4 +57,16 @@ body {
   font-family: Inter, Arial;
   font-weight: 600;
   font-size: 0.9rem;
+}
+
+.social-link:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 900px) {
+  .center-container{
+    padding: 40px;
+  }
 }
